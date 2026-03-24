@@ -35,3 +35,9 @@ def list_tasks():
 
 def send_notification(message):
     print(f"Notification: {message}")
+    
+    <<<<<<< HEAD
+print("Login successful!")
+=======
+print("Task added!")
+>>>>>>> feature/task-management
