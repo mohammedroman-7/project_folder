@@ -15,4 +15,18 @@ def user_login(username, password):
     else:
         print("Invalid username or password.")
         
-        
+        # app.py
+
+tasks = []
+
+def add_task(task_name):
+    tasks.append(task_name)
+    print(f"Task '{task_name}' added!")
+
+def list_tasks():
+    if tasks:
+        print("Tasks:")
+        for task in tasks:
+            print(f"- {task}")
+    else:
+        print("No tasks available.") 
