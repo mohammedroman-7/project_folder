@@ -30,3 +30,8 @@ def list_tasks():
             print(f"- {task}")
     else:
         print("No tasks available.") 
+        
+        # app.py
+
+def send_notification(message):
+    print(f"Notification: {message}")
